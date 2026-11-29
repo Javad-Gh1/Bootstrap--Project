@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://cdn.lineicons.com/5.0/lineicons.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="assets/bootStrap/bootstrap-5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <div id="preloader">
+      <div class="loader-spinner"></div>
+    </div>
+    <header class="header fixed-top bg-white">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg d-flex justify-content-between">
+          <a href="#">
+            <img src="assets/img/logo.svg" alt="logo" title="logo" />
+          </a>
+          <button
+            class="navbar-toggler border-0 shadow-none d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarMenu"
+          >
+            <ul class="navbar-nav m-0 p-0 ul-nav">
+              <li class="nav-item">
+                <a href="#home" class="home selected">Home</a>
+              </li>
+              <li class="">
+                <a href="#about" class="about">About</a>
+              </li>
+              <li class="">
+                <a href="#services" class="services">Services</a>
+              </li>
+              <li class="">
+                <a href="#portfolio" class="portfolio">Portfolio</a>
+              </li>
+              <li class="">
+                <a href="#team" class="team">Team</a>
+              </li>
+              <li class="">
+                <a href="#contact" class="contact">Contact</a>
+              </li>
+            </ul>
+            <div class="header-btn">
+              <a href="#" class="text-white rounded-5">Get Started</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <section id="home" class="first-section home position-relative h-100">
+      <div
+        class="first-section-wrapper w-100 position-absolute start-0 top-0 active"
+      >
+        <img
+          src="assets/img/1.jpg"
+          alt="bg"
+          title="bg"
+          class="object-fit-cover w-100"
+        />
+        <div
+          class="first-section-text d-flex align-items-center flex-column justify-content-center gap-3 position-absolute top-50 start-50 translate-middle z-2"
+        >
+          <h1 class="text-white text-center fw-bold">
+            Bootstrap 5 One Page Template
+          </h1>
+          <p class="text-white lead fs-5 text-center">
+            We Crafted an awesome design library that is robust and intuitive to
+            use. No matter you're building a business presentation website or a
+            complex web application our design blocks can easily be adapted for
+            your needs.
+          </p>
+          <a
+            href=""
+            class="fs-5 text-white text-decoration-none border border-1 border-white px-5 py-3 rounded-5"
+            >Read More</a
+          >
+        </div>
+      </div>
+      <div class="first-section-wrapper w-100 position-absolute start-0 top-0">
+        <img
+          src="assets/img/2.jpg"
+          alt="bg"
+          title="bg"
+          class="object-fit-cover w-100"
+        />
+        <div
+          class="first-section-text d-flex align-items-center flex-column justify-content-center gap-3 position-absolute top-50 start-50 translate-middle z-2"
+        >
+          <h1 class="text-white text-center fw-bold">
+            Bootstrap 5 One Page Template
+          </h1>
+          <p class="text-white lead fs-5 text-center">
+            Create Stunning Websites in Easier and Effecient Way! No matter
+            you're building a business presentation websit or a complex web
+            application our design blocks can easily be adapted for your needs.
+          </p>
+          <a
+            href=""
+            class="fs-5 text-white text-decoration-none border border-1 border-white px-5 py-3 rounded-5"
+            >Read More</a
+          >
+        </div>
+      </div>
+      <a
+        href=""
+        class="prev-slider d-flex align-items-center position-absolute top-50 p-3 rounded-circle translate-middle-y ms-3"
+      >
+        <i class="fas fa-arrow-left text-white fs-5"></i>
+      </a>
+      <a
+        href=""
+        class="next-slider d-flex align-items-center position-absolute top-50 end-0 border border-1 border-white p-3 rounded-circle translate-middle-y me-3"
+      >
+        <i class="fas fa-arrow-right text-white fs-5"></i>
+      </a>
+    </section>
+    <section class="secend-section about">
+      <div class="container">
+        <div
+          class="row justify-content-md-between justify-content-center gap-3"
+        >
+          <div class="text-box col-12 text-center d-flex flex-column gap-3">
+            <!-- اضافه شدن کلاس reveal و مقدار دهی پله‌ای به delay -->
+            <span class="fw-bolder text-primary fs-3 reveal" style="--delay: 1"
+              >Features</span
+            >
+
+            <h1 class="fs-1 fw-bold text-dark reveal" style="--delay: 2">
+              Why Choose?
+            </h1>
+
+            <div class="row justify-content-center">
+              <p
+                class="col-11 col-md-9 col-lg-6 text-center reveal"
+                style="--delay: 3"
+              >
+                At vero eos et accusamus et iusto odio dignissimos ducimus
+                quiblanditiis praesentium
+              </p>
+            </div>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-regular fa-layer-group fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Bootstrap 5</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-regular fa-pencil fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Bootstrap 5</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-regular fa-hand-pointer fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Bootstrap 5</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="third-section">
+      <div
+        class="row justify-content-start gap-5 align-items-center gap-4 flex flex-md-row flex-column"
+      >
+        <div
+          class="reveal-left col-11 col-sm-9 col-lg-6 mx-auto mx-lg-0 position-relative"
+        >
+          <img
+            src="assets/img/about-img.png"
+            alt="about-image"
+            title="about-image"
+            class="w-100"
+          />
+          <div
+            class="w-50 d-flex flex-column position-absolute start-50 top-50 p-3 secend-section-text-box justify-content-center align-items-center gap-2 rounded-5"
+          >
+            <h3 class="text-white fw-bold">5 Year Of Working Experience</h3>
+            <p class="text-white">
+              We Crafted an aweso design library that is robust and intuitive to
+              use.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-11 col-sm-9 col-lg-5 mx-auto mx-lg-0 flex-column">
+          <div class="w-100 flex-column">
+            <span class="fs-3 text-primary fw-bold reveal">About Us</span>
+            <h1 class="fs-1 text-dark fw-bold reveal">
+              Built-With Boostrap 5, a New Experiance
+            </h1>
+            <p class="fs-6 t-justify reveal">
+              We Crafted an awesome design library that is robust and intuitive
+              to use. No matter you're building a business presentation websit
+              or a complex web application our design
+            </p>
+          </div>
+          <div class="row w-100 flex-row">
+            <div class="col-6 flex-column align-items-start reveal">
+              <span class="fs-1 text-primary fw-bold">30k</span>
+              <h1 class="fs-4 fw-bold text-dark">Happy Client</h1>
+              <p class="fs-6">
+                We Crafted an awesome design library that is robust and
+              </p>
+            </div>
+            <div class="col-6 flex-column align-items-start">
+              <span class="fs-1 text-primary fw-bold">42k</span>
+              <h1 class="fs-4 fw-bold text-dark">Project Done</h1>
+              <p class="fs-6">
+                We Crafted an awesome design library that is robust and
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="four-section portfolio-section pt-130">
+      <div class="container">
+        <div
+          class="row justify-content-md-between justify-content-center gap-3"
+        >
+          <div class="text-box col-12 text-center d-flex flex-column gap-3">
+            <span class="fw-bolder text-primary fs-3 reveal">Features</span>
+            <h1 class="fs-1 fw-bold text-dark reveal">Why Choose?</h1>
+            <div class="row justify-content-center">
+              <p class="col-11 col-md-9 col-lg-6 text-center reveal">
+                At vero eos et accusamus et iusto odio dignissimos ducimus
+                quiblanditiis praesentium
+              </p>
+            </div>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-regular fa-leaf fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Clean & Refreshing</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-brands fa-bootstrap fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Solid Bootstrap 5</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-solid fa-briefcase fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Crafted for Business</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-solid fa-bolt fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Speed Optimized</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-solid fa-infinity fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Fully Customizable</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+          <div
+            class="secend-section-cart col-md-3 col-9 d-flex flex-column align-items-start justify-content-around border border-1 border-opacity-50 rounded-3 px-4 py-5 gap-3 mt-3"
+          >
+            <i
+              class="fa-solid fa-rotate fs-1 border border-2 border-primary rounded-circle text-primary"
+            ></i>
+            <h4 class="fw-bold text-black">Regular Updates</h4>
+            <p class="fs-6">
+              Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+              eirmod tempor ividunt labor dolore magna.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="portfolio" class="five-section">
+      <div id="container" class="container">
+        <div class="row">
+          <div class="five-section-text col-12">
+            <div class="row">
+              <div class="col-lg-6 align-items-center">
+                <span class="fs-3 text-primary fw-bold">Portfolio</span>
+                <h1 class="fs-1 fw-bold text-dark">Our Professional Work</h1>
+              </div>
+              <div class="col-lg-6 mt-3">
+                <p class="fs-5">
+                  We Crafted an awesome design library that is robust aintuitive
+                  to use. No matter you're building a busine presentation websit
+                  or a complex web application.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 my-4">
+            <div class="portfolio-btn-wrapper">
+              <button class="portfolio-btn active" data-filter="*">All</button>
+              <button class="portfolio-btn" data-filter=".branding">
+                Branding
+              </button>
+              <button class="portfolio-btn" data-filter=".marketing">
+                Marketing
+              </button>
+              <button class="portfolio-btn" data-filter=".web">
+                Web Design
+              </button>
+              <button class="portfolio-btn" data-filter=".graphic">
+                Graphic Design
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="row grid">
+          <div
+            class="col-lg-4 col-md-6 grid-item branding marketing"
+            style="position: absolute; left: 0px; top: 0px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-1.jpg"
+                  alt="portfolio-1"
+                  title="portfolio-1"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-1.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 grid-item marketing web"
+            style="position: absolute; left: 377.328px; top: 0px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-2.jpg"
+                  alt="portfolio-2"
+                  title="portfolio-2"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-2.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 grid-item web graphic"
+            style="position: absolute; left: 754.656px; top: 0px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-3.jpg"
+                  alt="portfolio-3"
+                  title="portfolio-3"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-3.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 grid-item branding web"
+            style="position: absolute; left: 0px; top: 294.984px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-4.jpg"
+                  alt="portfolio-4"
+                  title="portfolio-4"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-4.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 grid-item web marketing"
+            style="position: absolute; left: 754.656px; top: 338.438px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-6.jpg"
+                  alt="portfolio-6"
+                  title="portfolio-6"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-6.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 grid-item marketing graphic"
+            style="position: absolute; left: 377.328px; top: 437.75px"
+          >
+            <div class="portfolio-item-wrapper">
+              <div class="portfolio-img">
+                <img
+                  src="assets/img/portfolio-5.jpg"
+                  alt="portfolio-5"
+                  title="portfolio-5"
+                />
+              </div>
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <h4>Product Design</h4>
+                  <p>
+                    We Crafted an awesome design library that is robust and
+                    intuitive to business presentation.
+                  </p>
+                  <a
+                    href="assets/img/portfolio-5.jpg"
+                    data-fancybox="gallery"
+                    class="theme-btn border-btn glightbox"
+                    >Full View</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="six-section">
+      <div class="container">
+        <div class="row">
+          <div class="text-box col-12 text-center d-flex flex-column gap-3">
+            <span class="fw-bolder text-primary fs-3 reveal">Process</span>
+            <h1 class="fs-1 fw-bold text-dark reveal">Working Process</h1>
+            <div class="row justify-content-center">
+              <p class="col-11 col-md-9 col-lg-6 text-center reveal">
+                At vero eos et accusamus et iusto odio dignissimos ducimus
+                quiblanditiis praesentium
+              </p>
+            </div>
+          </div>
+          <div
+            class="row time-line-box flex-column-reverse flex-lg-row gap-5 gap-lg-0 mb-5 mb-lg-0"
+          >
+            <div
+              class="col-lg-5 d-flex flex-column justify-content-center align-items-center gap-3 text-lg-end text-start"
+            >
+              <span class="fw-bolder text-dark w-100 fs-4">Research</span>
+              <p>
+                At vero eos et accusamus et iusto odio dignissimos quiblanditiis
+                praesentium At vero eos et accusamus et iusto odio dignissimos
+                ducimusm.
+              </p>
+            </div>
+            <div class="col-lg-2 position-relative my-3 my-lg-0">
+              <div
+                class="height-line position-absolute d-none d-lg-inline h-100 start-50 translate-middle-x"
+              ></div>
+              <div
+                class="middle-icon position-absolute start-50 top-50 translate-middle"
+              >
+                <i class="fa fa-search"></i>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <img
+                src="assets/img/timeline-1.png"
+                alt="timeline-1"
+                title="timeline-1"
+                class="w-100"
+              />
+            </div>
+          </div>
+          <div
+            class="row time-line-box flex-column flex-lg-row gap-5 gap-lg-0 mb-5 mb-lg-0"
+          >
+            <div class="col-lg-5">
+              <img
+                src="assets/img/timeline-2.png"
+                alt="timeline-2"
+                title="timeline-2"
+                class="w-100"
+              />
+            </div>
+            <div class="col-lg-2 position-relative my-3 my-lg-0">
+              <div
+                class="height-line position-absolute d-none d-lg-inline h-100 start-50 translate-middle-x"
+              ></div>
+
+              <div
+                class="middle-icon position-absolute start-50 top-50 translate-middle"
+              >
+                <i class="fa-regular fa-layer-group"></i>
+              </div>
+            </div>
+            <div
+              class="col-lg-5 d-flex flex-column justify-content-center align-items-center gap-3 text-start"
+            >
+              <span class="fw-bolder text-dark w-100 fs-4 text-start"
+                >Design</span
+              >
+              <p>
+                At vero eos et accusamus et iusto odio dignissimos quiblanditiis
+                praesentium At vero eos et accusamus et iusto odio dignissimos
+                ducimusm.
+              </p>
+            </div>
+          </div>
+          <div
+            class="row time-line-box flex-column-reverse flex-lg-row gap-5 gap-lg-0 mb-5 mb-lg-0"
+          >
+            <div
+              class="col-lg-5 d-flex flex-column justify-content-center align-items-center gap-3 text-lg-end text-start"
+            >
+              <span class="fw-bolder text-dark w-100 fs-4">Code</span>
+              <p>
+                At vero eos et accusamus et iusto odio dignissimos quiblanditiis
+                praesentium At vero eos et accusamus et iusto odio dignissimos
+                ducimusm.
+              </p>
+            </div>
+            <div class="col-lg-2 position-relative my-3 my-lg-0">
+              <div
+                class="height-line position-absolute d-none d-lg-inline h-100 start-50 translate-middle-x"
+              ></div>
+
+              <div
+                class="middle-icon position-absolute start-50 top-50 translate-middle"
+              >
+                <i class="fas fa-display-code"></i>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <img
+                src="assets/img/timeline-3.png"
+                alt="timeline-3"
+                title="timeline-3"
+                class="w-100"
+              />
+            </div>
+          </div>
+          <div
+            class="row time-line-box flex-column flex-lg-row gap-5 gap-lg-0 mb-5 mb-lg-0"
+          >
+            <div class="col-12 col-lg-5">
+              <img
+                src="assets/img/timeline-4.png"
+                alt="timeline-4"
+                title="timeline-4"
+                class="w-100"
+              />
+            </div>
+            <div class="col-12 col-lg-2 position-relative my-2 my-lg-0">
+              <div
+                class="height-line position-absolute d-none d-lg-inline h-100 start-50 translate-middle-x"
+              ></div>
+              <div
+                class="middle-icon position-absolute start-50 top-50 translate-middle"
+              >
+                <i class="fas fa-rocket"></i>
+              </div>
+            </div>
+            <div
+              class="col-12 col-lg-5 d-flex flex-column justify-content-center align-items-center gap-3 text-start"
+            >
+              <span class="fw-bolder text-dark w-100 fs-4 text-start"
+                >Launch</span
+              >
+              <p>
+                At vero eos et accusamus et iusto odio dignissimos quiblanditiis
+                praesentium At vero eos et accusamus et iusto odio dignissimos
+                ducimusm.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="team" class="seven-section">
+      <div class="container z-3 mt-5 px-4 px-md-0">
+        <div class="row">
+          <div
+            class="text-box mt-5 mt-md-0 mt-lg-5 mb-md-5 mb-lg-0 z-3 col-12 text-center d-flex flex-column gap-3"
+          >
+            <span class="fw-bolder text-primary fs-3 reveal">Team</span>
+            <h1 class="fs-1 fw-bold text-dark reveal">Meet Our Expert</h1>
+            <div class="row justify-content-center">
+              <p class="col-11 col-md-9 col-lg-6 text-center reveal">
+                At vero eos et accusamus et iusto odio dignissimos ducimus
+                quiblanditiis praesentium
+              </p>
+            </div>
+          </div>
+          <div class="team-box mx-auto">
+            <div
+              class="row z-3 flex-wrap flex-lg-nowrap justify-content-center gap-3"
+            >
+              <div
+                class="team-card reveal col-md-5 col-lg-3 bg-body px-0 d-flex align-items-center flex-column justify-content-between rounded-3 overflow-hidden"
+              >
+                <div class="w-100 position-relative img-card">
+                  <img
+                    src="assets/img/team-1.jpg"
+                    alt="team-1"
+                    title="team-1"
+                    class="w-100"
+                  />
+                  <div
+                    class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end"
+                  >
+                    <ul class="d-flex justify-content-center gap-2">
+                      <li><i class="fab fa-facebook"></i></li>
+                      <li><i class="fab fa-twitter"></i></li>
+                      <li><i class="fab fa-linkedin"></i></li>
+                      <li><i class="fab fa-instagram"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <span class="fs-3 text-dark fw-bold mt-2">Michel Smith</span>
+                <p>Product Designer</p>
+              </div>
+              <div
+                class="team-card reveal col-md-5 col-lg-3 bg-body px-0 d-flex align-items-center flex-column justify-content-between rounded-3 overflow-hidden"
+              >
+                <div class="w-100 position-relative img-card">
+                  <img
+                    src="assets/img/team-2.jpg"
+                    alt="team-2"
+                    title="team-2"
+                    class="w-100"
+                  />
+                  <div
+                    class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end"
+                  >
+                    <ul class="d-flex justify-content-center gap-2">
+                      <li><i class="fab fa-facebook"></i></li>
+                      <li><i class="fab fa-twitter"></i></li>
+                      <li><i class="fab fa-linkedin"></i></li>
+                      <li><i class="fab fa-instagram"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <span class="fs-3 text-dark fw-bold mt-2">David Smith</span>
+                <p>Creative Designer</p>
+              </div>
+              <div
+                class="team-card reveal col-md-5 col-lg-3 bg-body px-0 d-flex align-items-center flex-column justify-content-between rounded-3 overflow-hidden"
+              >
+                <div class="w-100 position-relative img-card">
+                  <img
+                    src="assets/img/team-3.jpg"
+                    alt="team-3"
+                    title="team-3"
+                    class="w-100"
+                  />
+                  <div
+                    class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end"
+                  >
+                    <ul class="d-flex justify-content-center gap-2">
+                      <li><i class="fab fa-facebook"></i></li>
+                      <li><i class="fab fa-twitter"></i></li>
+                      <li><i class="fab fa-linkedin"></i></li>
+                      <li><i class="fab fa-instagram"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <span class="fs-3 text-dark fw-bold mt-2">John Doe</span>
+                <p>Graphic Designer</p>
+              </div>
+              <div
+                class="team-card reveal col-md-5 col-lg-3 bg-body px-0 d-flex align-items-center flex-column justify-content-between rounded-3 overflow-hidden"
+              >
+                <div class="w-100 position-relative img-card">
+                  <img
+                    src="assets/img/team-4.jpg"
+                    alt="team-4"
+                    title="team-4"
+                    class="w-100"
+                  />
+                  <div
+                    class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end"
+                  >
+                    <ul class="d-flex justify-content-center gap-2">
+                      <li><i class="fab fa-facebook"></i></li>
+                      <li><i class="fab fa-twitter"></i></li>
+                      <li><i class="fab fa-linkedin"></i></li>
+                      <li><i class="fab fa-instagram"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <span class="fs-3 text-dark fw-bold mt-2">Huoe John</span>
+                <p>Web Designer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="eight-section">
+      <div class="container">
+        <div class="row align-items-center flex-column flex-md-row">
+          <div class="col-xl-5 col-lg-7 f-flex flex-column text-light">
+            <span class="fs-3 fw-bold reveal">Hey</span>
+            <h2 class="fs-1 fw-bold my-2 my-md-3 reveal">
+              Do you have any project in mind?
+            </h2>
+            <p class="fs-5 reveal">
+              At vero eos et accusamus et iusto odio dignissimos ducimus
+              quiblanditiis praesentium
+            </p>
+          </div>
+          <div class="col-xl-7 col-lg-5 text-start text-lg-end">
+            <div class="a-btn p-0">
+              <a href="" class="text-white rounded-5">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="brand-slider py-4">
+      <div class="container-lg">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="assets/img/graygrids-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/lineicons-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/pagebulb-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/uideck-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/lineicons-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/pagebulb-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/uideck-logo.svg" alt="Logo" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/graygrids-logo.svg" alt="Logo" />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+    <section class="nine-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 text-light">
+            <span class="fs-3 fw-bold reveal">Subscribe</span>
+            <h1 class="fs-1 fw-bold reveal">Subscribe Our Newsletter</h1>
+          </div>
+          <div class="col-lg-6 position-relative">
+            <input
+              type="email"
+              class="input-style reveal"
+              placeholder="Your email"
+              required
+            />
+            <button class="input-btn">
+              <i class="fab fa-telegram reveal"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div
+            class="col-md-6 col-lg-3 col-xl-3 d-flex flex-column gap-4 align-items-start mt-3 mt-lg-1 px-4 px-lg-1"
+          >
+            <a href="#">
+              <img src="assets/img/logo.svg" alt="logo" title="logo" />
+            </a>
+            <p class="px-3">
+              We Crafted an awesome desig library that is robust and intuitive
+              to use. No matter you're building a business presentation websit.
+            </p>
+          </div>
+          <div
+            class="col-md-6 col-lg-2 col-xl-2 d-flex flex-column gap-4 align-items-start mt-3 mt-lg-1 px-4 px-lg-1"
+          >
+            <span class="fs-3 text-dark px-3">Quick Link</span>
+            #
+            <ul class="d-flex flex-column gap-2">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Content</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-md-6 col-lg-2 col-xl-3 d-flex flex-column gap-4 align-items-start align-items-lg-center mt-3 mt-lg-1 px-4 px-lg-1"
+          >
+            <span class="fs-3 text-dark px-3">Service</span>
+            <ul class="d-flex flex-column gap-2">
+              <li><a href="#">Marketing</a></li>
+              <li><a href="#">Branding</a></li>
+              <li><a href="#">Web Design</a></li>
+              <li><a href="#">Graphic Design</a></li>
+            </ul>
+          </div>
+          <div
+            class="col-md-6 col-lg-3 col-xl-2 d-flex flex-column gap-4 align-items-start mt-3 mt-lg-1 px-4 px-lg-1"
+          >
+            <span class="fs-3 text-dark px-3">Contact</span>
+            <ul class="d-flex flex-column gap-2">
+              <li><a href="">+00983467367234</a></li>
+              <li><a href="">yourmail@gmail.com</a></li>
+              <li><a href="">Jackson Heights, NY USA</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-area mt-5 py-4">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <ul
+                class="d-flex gap-3 justify-content-center justify-content-md-start"
+              >
+                <li><i class="fab fa-facebook"></i></li>
+                <li><i class="fab fa-twitter"></i></li>
+                <li><i class="fab fa-linkedin"></i></li>
+                <li><i class="fab fa-instagram"></i></li>
+              </ul>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              <p>Template by UIdeck</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="go-top">
+      <a href="#" class="w-100 h-100 text-light"
+        ><i class="fas fa-arrow-up"></i
+      ></a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="assets/bootStrap/bootstrap-5.3.8/dist/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  </body>
+</html>
